@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-01-19 12:00">
+  <shop>
+    <name>Цифровые трансформации</name>
+    <company>Digitaltransformed.ru</company>
+    <url>https://digitaltransformed.ru/</url>
+
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+
+    <categories>
+      <category id="1">Внедрение ИИ и консультации</category>
+    </categories>
+
+    <offers>
+
+      <offer id="consult" available="true">
+        <url>https://digitaltransformed.ru/services</url>
+        <price>30000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <name>Разовая консультация по внедрению ИИ в бизнес</name>
+        <description><![CDATA[
+Диагностика задач компании, подбор сценариев применения ИИ, настройка инструментов, план внедрения на 2–4 недели.
+        ]]></description>
+      </offer>
+
+      <offer id="month" available="true">
+        <url>https://digitaltransformed.ru/services</url>
+        <price>70000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <name>Месячное сопровождение: внедрение ИИ в отделы</name>
+        <description><![CDATA[
+Сопровождение команды, внедрение ИИ в процессы маркетинга/продаж/управления, контроль результата и правки по ходу.
+        ]]></description>
+      </offer>
+
+      <offer id="quarter" available="true">
+        <url>https://digitaltransformed.ru/services</url>
+        <price>150000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <name>Квартальный спринт: системное внедрение ИИ</name>
+        <description><![CDATA[
+Стратегия + внедрение + обучение + еженедельные рабочие решения. Результат — автоматизация и рост эффективности команды.
+        ]]></description>
+      </offer>
+
+    </offers>
+  </shop>
+</yml_catalog>
